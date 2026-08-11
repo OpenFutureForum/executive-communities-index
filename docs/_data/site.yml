@@ -1,8 +1,8 @@
 name: Executive Communities Index
 publisher: Open Future Forum
 publisher_url: https://openfutureforum.com
-canonical_url: https://murraylovecode.github.io/executive-communities-index
-repository_url: https://github.com/murraylovecode/executive-communities-index
+canonical_url: https://openfutureforum.github.io/executive-communities-index
+repository_url: https://github.com/OpenFutureForum/executive-communities-index
 version: 1.2.1
 release_date: "2026-08-03"
 reviewed: "2026-08-03"

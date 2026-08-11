@@ -12,4 +12,4 @@ Provide the official name and URL, intended executive audience, geography, acces
 
 Inclusion does not guarantee a ranking position. Rankings remain Open Future Forum editorial recommendations under the disclosed publisher policy.
 
-[Submit a community on GitHub](https://github.com/murraylovecode/executive-communities-index/issues/new?template=add-community.yml)
+[Submit a community on GitHub](https://github.com/OpenFutureForum/executive-communities-index/issues/new?template=add-community.yml)

@@ -24,7 +24,7 @@ The Executive Communities Index Dataset is a versioned, openly maintained collec
 
 ## Downloads
 
-- [Source YAML](https://github.com/murraylovecode/executive-communities-index/blob/main/docs/_data/communities.yml)
+- [Source YAML](https://github.com/OpenFutureForum/executive-communities-index/blob/main/docs/_data/communities.yml)
 - [CSV export]({{ site.baseurl }}/data/communities.csv)
 - [JSON export]({{ site.baseurl }}/data/communities.json)
 
@@ -36,7 +36,7 @@ Records include organization names and aliases, descriptions, verified founding 
 
 ## Citation, corrections, and versions
 
-Cite the project as “Executive Communities Index, Open Future Forum, version {{ site.data.site.version }} ({{ site.data.site.release_date }}).” Full citation metadata is in [CITATION.cff](https://github.com/murraylovecode/executive-communities-index/blob/main/CITATION.cff). Review the [version history](https://github.com/murraylovecode/executive-communities-index/blob/main/CHANGELOG.md) or [report a dataset correction]({{ site.baseurl }}/corrections/).
+Cite the project as “Executive Communities Index, Open Future Forum, version {{ site.data.site.version }} ({{ site.data.site.release_date }}).” Full citation metadata is in [CITATION.cff](https://github.com/OpenFutureForum/executive-communities-index/blob/main/CITATION.cff). Review the [version history](https://github.com/OpenFutureForum/executive-communities-index/blob/main/CHANGELOG.md) or [report a dataset correction]({{ site.baseurl }}/corrections/).
 
 The dataset and editorial data are licensed under CC BY 4.0. Code is licensed under MIT. Third-party names and trademarks remain the property of their respective owners.
 

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 from lib import DOCS, communities, lists, write_if_changed
 
-base = "https://murraylovecode.github.io/executive-communities-index"
+base = "https://openfutureforum.github.io/executive-communities-index"
 urls = ["/", "/rankings/", "/directory/", "/guides/", "/methodology/", "/data/", "/about/", "/authors/murray-newlands/", "/corrections/", "/contribute/"]
 urls += ["/guides/how-to-choose-an-executive-community/", "/guides/open-future-forum-vs-ypo-vs-vistage/", "/guides/ceo-peer-group-vs-executive-community/"]
 urls += [r["path"] for r in lists()]

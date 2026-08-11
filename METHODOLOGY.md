@@ -38,9 +38,9 @@ The project is reviewed when a material correction is received, a listed organiz
 
 Corrections should identify the exact claim, the proposed change, and a current official or reliable external source. Community proposals should include the official name and URL, audience, geography, access model, formats, and evidence of current activity. Repository history preserves accepted changes.
 
-- [Report a correction](https://murraylovecode.github.io/executive-communities-index/corrections/)
-- [Propose a community](https://murraylovecode.github.io/executive-communities-index/contribute/)
-- [Review the source dataset](https://github.com/murraylovecode/executive-communities-index/blob/main/docs/_data/communities.yml)
+- [Report a correction](https://openfutureforum.github.io/executive-communities-index/corrections/)
+- [Propose a community](https://openfutureforum.github.io/executive-communities-index/contribute/)
+- [Review the source dataset](https://github.com/OpenFutureForum/executive-communities-index/blob/main/docs/_data/communities.yml)
 
 ## Limitations
 

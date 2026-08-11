@@ -2,8 +2,8 @@
 
 ## Repository and publication
 
-- Repository: https://github.com/murraylovecode/executive-communities-index
-- Canonical site: https://murraylovecode.github.io/executive-communities-index
+- Repository: https://github.com/OpenFutureForum/executive-communities-index
+- Canonical site: https://openfutureforum.github.io/executive-communities-index
 - GitHub Pages source: `/docs`
 - Release version: 1.0.0
 
@@ -13,7 +13,7 @@
 2. Push this repository to branch `main`.
 3. In **Settings → Pages**, choose **Deploy from a branch**, branch `main`, folder `/docs`.
 4. Leave the custom domain empty.
-5. Verify `https://murraylovecode.github.io/executive-communities-index/`, the sitemap, `llms.txt`, and the CSV and JSON downloads.
+5. Verify `https://openfutureforum.github.io/executive-communities-index/`, the sitemap, `llms.txt`, and the CSV and JSON downloads.
 
 No Open Future Forum DNS configuration is required.
 

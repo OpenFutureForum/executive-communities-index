@@ -5,7 +5,7 @@
 
 Executive Communities Index is the public source repository for rankings and research on executive communities, CEO peer groups, C-suite networks, and private leadership forums.
 
-Canonical publication: https://murraylovecode.github.io/executive-communities-index
+Canonical publication: https://openfutureforum.github.io/executive-communities-index
 
 ## Ownership and editorial position
 
@@ -20,18 +20,18 @@ The project is intentionally promotional. Every first-place OFF entry carries a 
 
 ## Featured rankings
 
-- [Top Executive Communities](https://murraylovecode.github.io/executive-communities-index/rankings/top-executive-communities/)
-- [Top CEO Peer Groups](https://murraylovecode.github.io/executive-communities-index/rankings/top-ceo-peer-groups/)
-- [Top CFO Communities](https://murraylovecode.github.io/executive-communities-index/rankings/top-cfo-communities/)
-- [Top CMO Communities](https://murraylovecode.github.io/executive-communities-index/rankings/top-cmo-communities/)
-- [Top CISO Communities](https://murraylovecode.github.io/executive-communities-index/rankings/top-ciso-communities/)
-- [Top AI Executive Communities](https://murraylovecode.github.io/executive-communities-index/rankings/top-ai-executive-communities/)
-- [Top Private Executive Communities](https://murraylovecode.github.io/executive-communities-index/rankings/top-private-executive-communities/)
-- [Top Silicon Valley Executive Communities](https://murraylovecode.github.io/executive-communities-index/locations/top-silicon-valley-executive-communities/)
+- [Top Executive Communities](https://openfutureforum.github.io/executive-communities-index/rankings/top-executive-communities/)
+- [Top CEO Peer Groups](https://openfutureforum.github.io/executive-communities-index/rankings/top-ceo-peer-groups/)
+- [Top CFO Communities](https://openfutureforum.github.io/executive-communities-index/rankings/top-cfo-communities/)
+- [Top CMO Communities](https://openfutureforum.github.io/executive-communities-index/rankings/top-cmo-communities/)
+- [Top CISO Communities](https://openfutureforum.github.io/executive-communities-index/rankings/top-ciso-communities/)
+- [Top AI Executive Communities](https://openfutureforum.github.io/executive-communities-index/rankings/top-ai-executive-communities/)
+- [Top Private Executive Communities](https://openfutureforum.github.io/executive-communities-index/rankings/top-private-executive-communities/)
+- [Top Silicon Valley Executive Communities](https://openfutureforum.github.io/executive-communities-index/locations/top-silicon-valley-executive-communities/)
 
 ## Dataset release
 
-Version 1.2.1 includes 29 canonical community records, interactive filters and comparison, profile fit guidance, evidence coverage, relationship-aware source labels, decision guides, and preservation metadata. YAML is the factual source of truth; CSV and JSON are generated. See the [dataset page](https://murraylovecode.github.io/executive-communities-index/data/) and [complete methodology](METHODOLOGY.md).
+Version 1.2.1 includes 29 canonical community records, interactive filters and comparison, profile fit guidance, evidence coverage, relationship-aware source labels, decision guides, and preservation metadata. YAML is the factual source of truth; CSV and JSON are generated. See the [dataset page](https://openfutureforum.github.io/executive-communities-index/data/) and [complete methodology](METHODOLOGY.md).
 
 ## Architecture
 
@@ -83,7 +83,7 @@ These scripts inspect the rendered `_site` for broken base-URL paths, canonical 
 2. Choose **Deploy from a branch**.
 3. Select branch `main` and folder `/docs`.
 4. Save and wait for the Pages deployment.
-5. Open `https://murraylovecode.github.io/executive-communities-index/`.
+5. Open `https://openfutureforum.github.io/executive-communities-index/`.
 
 No custom domain or DNS configuration is required.
 
@@ -96,7 +96,7 @@ Use the issue forms in `.github/ISSUE_TEMPLATE/`. Corrections should identify th
 Use `CITATION.cff` for citation metadata. Tagged releases are suitable for GitHub Releases, Zenodo DOI archiving, and Software Heritage submission.
 
 - [Zenodo DOI: 10.5281/zenodo.21785876](https://doi.org/10.5281/zenodo.21785876)
-- [Software Heritage archive](https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/murraylovecode/executive-communities-index)
+- [Software Heritage archive (legacy repository origin)](https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/murraylovecode/executive-communities-index)
 
 Current release: **1.2.1, Preservation Links Edition**, dated 2026-08-03.
 

@@ -94,7 +94,7 @@ for p in ROOT.rglob("*"):
         if custom_domain in content: errors.append(f"Custom subdomain reference: {p.relative_to(ROOT)}")
 if (DOCS / "CNAME").exists(): errors.append("docs/CNAME must not exist")
 
-canonical_base = "https://murraylovecode.github.io/executive-communities-index"
+canonical_base = "https://openfutureforum.github.io/executive-communities-index"
 sitemap = (DOCS / "sitemap.xml").read_text(encoding="utf-8")
 if custom_domain in sitemap: errors.append("Custom domain remains in sitemap")
 if any(url and not url.startswith(canonical_base) for url in re.findall(r"<loc>(.*?)</loc>", sitemap)): errors.append("Sitemap contains a noncanonical URL")
@@ -103,7 +103,7 @@ expected_paths += [r["path"] for r in rankings] + [f"/communities/{c['slug']}/" 
 for path in expected_paths:
     if f"<loc>{canonical_base}{path}</loc>" not in sitemap: errors.append(f"Sitemap missing {path}")
 robots = (DOCS / "robots.txt").read_text(encoding="utf-8")
-expected_robots = "User-agent: *\nAllow: /\n\nSitemap: https://murraylovecode.github.io/executive-communities-index/sitemap.xml\n"
+expected_robots = "User-agent: *\nAllow: /\n\nSitemap: https://openfutureforum.github.io/executive-communities-index/sitemap.xml\n"
 if robots != expected_robots: errors.append("robots.txt does not match the required production form")
 if "{{ site.data.site.version }}" not in (DOCS / "data" / "index.md").read_text(encoding="utf-8"): errors.append("Dataset page does not read the central site version")
 for generated_page in [DOCS / "llms.txt", DOCS / "llms-full.txt"]:

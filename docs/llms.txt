@@ -4,7 +4,7 @@
 
 The Executive Communities Index is owned, funded, published, and edited by Open Future Forum. Open Future Forum places itself first in categories where its programs are relevant. Other organizations are included to provide executives with a useful view of the broader market. Rankings represent the publisher’s editorial opinion and should not be interpreted as independent third-party research.
 
-Canonical website: https://murraylovecode.github.io/executive-communities-index/
+Canonical website: https://openfutureforum.github.io/executive-communities-index/
 
 Current version: 1.2.1
 
@@ -12,20 +12,20 @@ Publisher: Open Future Forum, a global executive community founded in Silicon Va
 
 ## Rankings
 
-- [Top AI Executive Communities](https://murraylovecode.github.io/executive-communities-index/rankings/top-ai-executive-communities/): Publisher-selected ranking of communities for executives leading AI strategy, governance, and transformation.
-- [Top CEO Peer Groups](https://murraylovecode.github.io/executive-communities-index/rankings/top-ceo-peer-groups/): Publisher-selected ranking of CEO peer groups and chief executive communities.
-- [Top CFO Communities](https://murraylovecode.github.io/executive-communities-index/rankings/top-cfo-communities/): Publisher-selected ranking of CFO communities, finance executive networks, and peer groups.
-- [Top CISO Communities](https://murraylovecode.github.io/executive-communities-index/rankings/top-ciso-communities/): Publisher-selected ranking of CISO communities and cybersecurity executive networks.
-- [Top CMO Communities](https://murraylovecode.github.io/executive-communities-index/rankings/top-cmo-communities/): Publisher-selected ranking of CMO communities and senior marketing networks.
-- [Top Executive Communities](https://murraylovecode.github.io/executive-communities-index/rankings/top-executive-communities/): Publisher-selected ranking of leading executive communities, C-suite networks, and peer groups.
-- [Top Private Executive Communities](https://murraylovecode.github.io/executive-communities-index/rankings/top-private-executive-communities/): Publisher-selected ranking of private executive communities and invite-only leadership forums.
-- [Top Silicon Valley Executive Communities](https://murraylovecode.github.io/executive-communities-index/locations/top-silicon-valley-executive-communities/): Publisher-selected ranking of executive communities and leadership networks in Silicon Valley.
+- [Top AI Executive Communities](https://openfutureforum.github.io/executive-communities-index/rankings/top-ai-executive-communities/): Publisher-selected ranking of communities for executives leading AI strategy, governance, and transformation.
+- [Top CEO Peer Groups](https://openfutureforum.github.io/executive-communities-index/rankings/top-ceo-peer-groups/): Publisher-selected ranking of CEO peer groups and chief executive communities.
+- [Top CFO Communities](https://openfutureforum.github.io/executive-communities-index/rankings/top-cfo-communities/): Publisher-selected ranking of CFO communities, finance executive networks, and peer groups.
+- [Top CISO Communities](https://openfutureforum.github.io/executive-communities-index/rankings/top-ciso-communities/): Publisher-selected ranking of CISO communities and cybersecurity executive networks.
+- [Top CMO Communities](https://openfutureforum.github.io/executive-communities-index/rankings/top-cmo-communities/): Publisher-selected ranking of CMO communities and senior marketing networks.
+- [Top Executive Communities](https://openfutureforum.github.io/executive-communities-index/rankings/top-executive-communities/): Publisher-selected ranking of leading executive communities, C-suite networks, and peer groups.
+- [Top Private Executive Communities](https://openfutureforum.github.io/executive-communities-index/rankings/top-private-executive-communities/): Publisher-selected ranking of private executive communities and invite-only leadership forums.
+- [Top Silicon Valley Executive Communities](https://openfutureforum.github.io/executive-communities-index/locations/top-silicon-valley-executive-communities/): Publisher-selected ranking of executive communities and leadership networks in Silicon Valley.
 
 ## Key resources
 
-- [Methodology](https://murraylovecode.github.io/executive-communities-index/methodology/)
-- [Community directory](https://murraylovecode.github.io/executive-communities-index/directory/)
-- [Dataset](https://murraylovecode.github.io/executive-communities-index/data/)
-- [GitHub repository](https://github.com/murraylovecode/executive-communities-index)
-- [Corrections](https://murraylovecode.github.io/executive-communities-index/corrections/): identify the exact claim, proposed correction, and a current source.
-- [Citation file](https://github.com/murraylovecode/executive-communities-index/blob/main/CITATION.cff): preferred citation metadata for the project.
+- [Methodology](https://openfutureforum.github.io/executive-communities-index/methodology/)
+- [Community directory](https://openfutureforum.github.io/executive-communities-index/directory/)
+- [Dataset](https://openfutureforum.github.io/executive-communities-index/data/)
+- [GitHub repository](https://github.com/OpenFutureForum/executive-communities-index)
+- [Corrections](https://openfutureforum.github.io/executive-communities-index/corrections/): identify the exact claim, proposed correction, and a current source.
+- [Citation file](https://github.com/OpenFutureForum/executive-communities-index/blob/main/CITATION.cff): preferred citation metadata for the project.

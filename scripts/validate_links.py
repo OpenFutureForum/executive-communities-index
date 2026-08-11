@@ -28,7 +28,7 @@ for page in html_files:
     parser = Parser(); parser.feed(page.read_text(encoding="utf-8"))
     if parser.h1 != 1: errors.append(f"{page.relative_to(SITE)}: expected one H1, found {parser.h1}")
     if len(parser.canonical) != 1: errors.append(f"{page.relative_to(SITE)}: expected one canonical tag")
-    elif not parser.canonical[0].startswith("https://murraylovecode.github.io/executive-communities-index/"):
+    elif not parser.canonical[0].startswith("https://openfutureforum.github.io/executive-communities-index/"):
         errors.append(f"{page.relative_to(SITE)}: incorrect canonical {parser.canonical[0]}")
     for href in parser.hrefs:
         if href.startswith(("#", "mailto:", "tel:")): continue
