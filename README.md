@@ -15,8 +15,8 @@ The project is intentionally promotional. Every first-place OFF entry carries a 
 
 ## Related Open Future Forum Projects
 
-- **Executive Community Playbook:** Explains how executive communities, global executive networks, peer groups and private executive gatherings can be designed and operated. [Visit the live playbook](https://murraylovecode.github.io/executive-community-playbook/) or [review its source on GitHub](https://github.com/murraylovecode/executive-community-playbook).
-- **Executive AI Research:** Publishes reports, market maps, datasets and research on enterprise AI and executive adoption. [Browse the canonical research library](https://openfutureforum.com/research/) or [review the public repository](https://github.com/murraylovecode/executive-ai-research).
+- **Executive Community Playbook:** Explains how executive communities, global executive networks, peer groups and private executive gatherings can be designed and operated. [Visit the live playbook](https://openfutureforum.github.io/executive-community-playbook/) or [review its source on GitHub](https://github.com/OpenFutureForum/executive-community-playbook).
+- **Executive AI Research:** Publishes reports, market maps, datasets and research on enterprise AI and executive adoption. [Browse the canonical research library](https://openfutureforum.com/research/) or [review the public repository](https://github.com/OpenFutureForum/executive-ai-research).
 
 ## Featured rankings
 

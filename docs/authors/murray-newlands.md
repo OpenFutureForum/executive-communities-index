@@ -16,7 +16,7 @@ The Executive Communities Index is an Open Future Forum publication. Murray revi
 
 - [Open Future Forum](https://openfutureforum.com)
 - [Murray Newlands](https://murraynewlands.com)
-- [Executive AI Research on GitHub](https://github.com/murraylovecode/executive-ai-research)
+- [Executive AI Research on GitHub](https://github.com/OpenFutureForum/executive-ai-research)
 - [Editorial methodology]({{ '/methodology/' | relative_url }})
 - [Corrections process]({{ '/corrections/' | relative_url }})
 
