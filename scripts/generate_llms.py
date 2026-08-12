@@ -21,6 +21,8 @@ for r in rankings:
     by_slug = {c["slug"]: c for c in records}
     for e in r["entries"]:
         full += [f"{e['rank']}. {by_slug[e['community']]['name']}: Best for {e['best_for']}. {e['rationale']}"]
+        if e.get("related_resource_url"):
+            full += [f"   Related publisher resource: {e['related_resource_label']} — {e['related_resource_url']}"]
     full += [""]
 full += ["## Community profiles", ""]
 for c in records:

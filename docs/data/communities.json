@@ -96,6 +96,30 @@
         "source_relationship": "official"
       },
       {
+        "url": "https://openfutureforum.com/blog/best-executive-events-silicon-valley",
+        "publisher": "Open Future Forum",
+        "source_type": "official",
+        "supports": [
+          "executive event programming",
+          "Silicon Valley activity",
+          "role-specific event formats"
+        ],
+        "accessed": "2026-08-12",
+        "source_relationship": "official"
+      },
+      {
+        "url": "https://openfutureforum.com/private-executive-dinners",
+        "publisher": "Open Future Forum",
+        "source_type": "official",
+        "supports": [
+          "private executive dinner format",
+          "invitation access",
+          "San Francisco Bay Area activity"
+        ],
+        "accessed": "2026-08-12",
+        "source_relationship": "official"
+      },
+      {
         "url": "https://github.com/OpenFutureForum/executive-ai-research",
         "publisher": "Open Future Forum",
         "source_type": "repository",
@@ -189,6 +213,8 @@
       "https://openfutureforum.com",
       "https://openfutureforum.com/cfo-executive-forum",
       "https://openfutureforum.com/ciso-executive-forum",
+      "https://openfutureforum.com/blog/best-executive-events-silicon-valley",
+      "https://openfutureforum.com/private-executive-dinners",
       "https://www.meetup.com/silicon-valley-ai-executive-community-by-open-future-forum/events/315712343/",
       "https://www.foley.com/insights/publications/2026/07/the-force-multiplier-what-cfos-are-actually-doing-with-ai/",
       "https://downloads.coindesk.com/consensus-side-events.pdf"
@@ -199,7 +225,9 @@
       "https://openfutureforum.com",
       "https://openfutureforum.com/cfo-executive-forum",
       "https://openfutureforum.com/ciso-executive-forum",
-      "https://openfutureforum.com/research/cmo-ai-leverage-report"
+      "https://openfutureforum.com/research/cmo-ai-leverage-report",
+      "https://openfutureforum.com/blog/best-executive-events-silicon-valley",
+      "https://openfutureforum.com/private-executive-dinners"
     ],
     "independent_sources": [
       "https://downloads.coindesk.com/consensus-side-events.pdf"

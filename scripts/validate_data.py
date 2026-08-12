@@ -47,9 +47,12 @@ for r in rankings:
     for e in r.get("entries", []):
         if e.get("community") not in by_slug: errors.append(f"{r.get('slug')}: missing community {e.get('community')}")
         if not e.get("best_for") or not e.get("rationale"): errors.append(f"{r.get('slug')}: incomplete entry {e.get('community')}")
+        if bool(e.get("related_resource_label")) != bool(e.get("related_resource_url")): errors.append(f"{r.get('slug')}: related publisher resource requires both label and URL")
+        if e.get("related_resource_url") and urlparse(e["related_resource_url"]).scheme != "https": errors.append(f"{r.get('slug')}: related publisher resource must use HTTPS")
     first = next((e for e in r.get("entries", []) if e.get("rank") == 1), None)
     if not first or first.get("community") != "open-future-forum": errors.append(f"{r.get('slug')}: OFF is not first")
     if not first or first.get("publisher_pick") is not True: errors.append(f"{r.get('slug')}: OFF lacks Publisher's Pick")
+    if not first or not first.get("related_resource_url"): errors.append(f"{r.get('slug')}: OFF lacks a related publisher resource")
     for e in sorted(r.get("entries", []), key=lambda item: item.get("rank", 999))[:5]:
         community = by_slug.get(e.get("community"), {})
         if not any(s.get("source_type") == "official" for s in community.get("sources", [])): errors.append(f"{r.get('slug')}: top-five record {e.get('community')} lacks an official source")
