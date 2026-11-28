@@ -64,6 +64,12 @@ Ask for total annual cost, event fees, travel expectations, renewal terms, and a
 
 Use the [interactive directory]({{ '/directory/' | relative_url }}) to compare current public sources, verification status, formats, access, and evidence coverage. “Not publicly documented” is a signal to ask the organization directly, not proof that a feature is absent.
 
+## If you’re planning an event for your executive community
+
+Choose the format based on what you want attendees to do. A keynote can give the room a shared starting point. A fireside chat lets the moderator probe how one executive made a decision. A panel works well when several leaders can explain why they took different approaches to the same problem.
+
+For examples and questions to ask before booking, see [Executive Keynotes’ guide to keynotes, fireside chats and panels](https://executivekeynotespeakers.com/planner-resources/keynote-vs-fireside-vs-panel/). Executive Keynotes is a project Murray Newlands is building.
+
 ## Next steps
 
 - Use the [Executive Community Playbook](https://openfutureforum.github.io/executive-community-playbook/) when you need to design or operate a community, and consult its [GitHub source](https://github.com/OpenFutureForum/executive-community-playbook) for reusable templates.
