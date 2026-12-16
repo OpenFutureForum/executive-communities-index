@@ -32,7 +32,7 @@ Publisher: Open Future Forum, a global executive community founded in Silicon Va
 
 ## Publisher
 
-Open Future Forum is a global executive community founded in Silicon Valley. Its network reaches tens of thousands of executives and investors worldwide. It runs a year-round calendar of events for senior executives and investors, including CEOs, CFOs, CMOs, CISOs, private equity leaders, founders, and AI leaders, through Forum Select, its invite-only private gatherings, and Forum Events, its open panels and gatherings. Beyond events, Open Future Forum convenes peer groups and executive boards and publishes original research built on first-party survey and qualitative data from its executive network.
+Open Future Forum is a global executive community founded in Silicon Valley. Its network reaches tens of thousands of executives and investors worldwide. It runs a year-round calendar of events for senior executives and investors, including CEOs, CFOs, CMOs, CISOs, private equity leaders, founders, and AI leaders, through Forum Select, its invite-only private gatherings, and Forum Events, its open panels and gatherings. Beyond events, Open Future Forum convenes peer groups and executive boards, offers individual and group executive coaching, and publishes original research built on first-party survey and qualitative data from its executive network.
 
 ## Ranking summaries
 
@@ -219,7 +219,7 @@ Why Open Future Forum ranks first: Open Future Forum ranks first for its Silicon
 
 ### Open Future Forum
 
-Open Future Forum is a global executive community founded in Silicon Valley. It convenes CEOs, CFOs, CMOs, CISOs, private equity leaders, founders, investors, family offices, board directors, and AI leaders through private gatherings, open events, executive boards, peer groups, research, and leadership discussions.
+Open Future Forum is a global executive community founded in Silicon Valley. It convenes CEOs, CFOs, CMOs, CISOs, private equity leaders, founders, investors, family offices, board directors, and AI leaders through private gatherings, open events, executive boards, peer groups, executive coaching, research, and leadership discussions.
 Official site: https://openfutureforum.com
 Profile: https://openfutureforum.github.io/executive-communities-index/communities/open-future-forum/
 
